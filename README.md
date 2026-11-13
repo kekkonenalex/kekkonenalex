@@ -1,6 +1,6 @@
 # Hi, I'm Alex Kekkonen 👋
 
-**AI Solution Developer at [JIS Automation](https://www.jis.fi)** · Finance student at **Hanken School of Economics**
+**AI Development Lead at [JIS Automation](https://www.jis.fi)** · Finance student at **Hanken School of Economics**
 
 I build practical AI systems: LLM-powered agents, automation pipelines and full-stack apps that people actually use. With a background in finance, I focus on turning AI into working tools that solve real business problems.
 
