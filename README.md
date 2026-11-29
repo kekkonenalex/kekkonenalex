@@ -19,10 +19,10 @@ I build practical AI systems: LLM-powered agents, automation pipelines and full-
 
 ## 🚀 Featured projects
 
-### Otso: a personal AI assistant *(private, code available on request)* · [architecture map](https://kekkonenalex.github.io/otso-map/)
+### Otso: a personal AI assistant *(private)* · [architecture map](https://kekkonenalex.github.io/otso-map/)
 <img src="assets/otso-banner.png" alt="Otso's mark, a bear's head drawn in green aurora rays under an aurora curtain, beside the wordmark OTSO" width="100%">
 
-My own AI assistant, named after the bear of Finnish folklore. It runs around the clock on a small Azure server and talks to me in Telegram and a private web app, by text or by voice. It plans my day from my calendar, Moodle and email, logs expenses, answers in Finnish or English, and asks before doing anything it can't undo. It's built to be cheap: a fast Claude model by default, the larger one only for hard reasoning, and it keeps working when the API credit runs out.
+My personal AI assistant. It runs around the clock on a small Azure server and talks to me in Telegram and a private web app, by text or by voice. It plans my day from my calendar, Moodle and email, logs expenses, answers in Finnish, English or Swedish and asks before doing anything it can't undo. It's built to be cheap: a fast Claude model by default, the larger one only for hard reasoning, and it keeps working when the API credit runs out.
 
 **Otso Markets**, its portfolio analyst, is a second Telegram bot. It follows my holdings across three brokers every hour, explains big moves with sources, scores each holding nightly with four statistical models, keeps a paper portfolio to grade its own calls, and writes a weekly review.
 `Python` `Anthropic API` `Telegram Bot API` `Azure` `SQLite` `Deepgram`
@@ -39,11 +39,11 @@ A mobile-first expense tracker with budgets and forecasting. Its secure, least-p
 Custom Claude Code skills (multi-agent councils, judge-and-synthesise runs, self-verification modes), a TypeScript MCP server for live web search, and cross-platform bootstrap scripts.
 `Claude Code` `MCP` `TypeScript`
 
-### Flight Deal Agent *(private, code available on request)*
+### Flight Deal Agent *(private)*
 An autonomous agent that monitors flight prices hourly. It uses an LLM-in-the-loop to summarise deals, has a pluggable data-source interface and sends deduplicated email alerts.
 `Python` `Anthropic API` `GitHub Actions` `Supabase` `pytest`
 
-### Vinted Reseller Automation *(private, code available on request)*
+### Vinted Reseller Automation *(private)*
 Scheduled inventory and sales tracking for a reselling side business. It scrapes listings, detects sales automatically and generates Excel profit reports.
 `Python` `Selenium` `openpyxl` `GitHub Actions`
 
