@@ -19,7 +19,7 @@ I build practical AI systems: LLM-powered agents, automation pipelines and full-
 
 ## 🚀 Featured projects
 
-### Otso: a personal AI assistant *(private, code available on request)*
+### Otso: a personal AI assistant *(private, code available on request)* · [architecture map](https://kekkonenalex.github.io/otso-map/)
 <img src="assets/otso-banner.png" alt="Otso's mark, a bear's head drawn in green aurora rays under an aurora curtain, beside the wordmark OTSO" width="100%">
 
 My own AI assistant, named after the bear of Finnish folklore. It runs around the clock on a small Azure server and talks to me in Telegram and a private web app, by text or by voice. It plans my day from my calendar, Moodle and email, logs expenses, answers in Finnish or English, and asks before doing anything it can't undo. It's built to be cheap: a fast Claude model by default, the larger one only for hard reasoning, and it keeps working when the API credit runs out.
